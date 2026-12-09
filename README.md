@@ -1,6 +1,6 @@
 # Law oracle
 
-[![Checks against reader-ergonomics](https://github.com/Tewf/law-oracle/actions/workflows/checks.yml/badge.svg)](https://github.com/Tewf/law-oracle/actions/workflows/checks.yml)
+[![Checks against reader-ergonomics](https://github.com/demolombe/law-oracle/actions/workflows/checks.yml/badge.svg)](https://github.com/demolombe/law-oracle/actions/workflows/checks.yml)
 
 A statute written as code that a program checks, so that a question about a case gets a verdict with its trace, and a
 question the text does not settle is said to be one. The field calls this **rules as code**, and applying a statute to
@@ -55,7 +55,7 @@ digraph verdict {
 - **A Lean claim takes the claim shape of [reader-ergonomics-blueprint](https://github.com/Tewf/reader-ergonomics-blueprint)**,
   whose own review of autoformalization left law out; this repository picks law up.
 - **Its decisions take the record shape of [reader-ergonomics-software-design](https://github.com/Tewf/reader-ergonomics-software-design)**, v1.1.0.
-- **[ai-augmented-law-oracle](https://github.com/Tewf/ai-augmented-law-oracle)** is its sibling: a model translates
+- **[ai-augmented-law-oracle](https://github.com/demolombe/ai-augmented-law-oracle)** is its sibling: a model translates
   statutes into code and verdicts into words, judged by this repository's checks.
 - **It obeys [reader-ergonomics](https://github.com/Tewf/reader-ergonomics/blob/722cfa4b0ad65968e2c7e6fdc07057c9bab0e172/standard.md)** (v1.24.3) and runs its checks in CI.
 
@@ -68,7 +68,7 @@ digraph verdict {
 | in | claims over every case, proved in Lean | what a test cannot show |
 | out | finding the facts of a case | a question of evidence, not of the rule |
 | out | legal advice | the oracle states what a text computes, never what to do |
-| out | the model's translation | [ai-augmented-law-oracle](https://github.com/Tewf/ai-augmented-law-oracle) |
+| out | the model's translation | [ai-augmented-law-oracle](https://github.com/demolombe/ai-augmented-law-oracle) |
 
 ## Baselines
 
@@ -86,7 +86,7 @@ Three deliverables, each a measure another project can rely on. None is started.
    case. This measures whether completeness and consistency checks find anything real.
 2. **A disagreement enumerator.** Given two Catala encodings of one provision, Z3 lists the input cases where their
    decisions differ (the measure of Vernie 2026). It is the instrument that scores a second encoding against a reference,
-   which the sibling [ai-augmented-law-oracle](https://github.com/Tewf/ai-augmented-law-oracle) needs.
+   which the sibling [ai-augmented-law-oracle](https://github.com/demolombe/ai-augmented-law-oracle) needs.
 3. **The first encoding of our own,** of a provision whose reference encoding exists, so that it can be compared by
    decisions from its first day.
 

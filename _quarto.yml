@@ -13,7 +13,7 @@ project:
 website:
   title: "Law oracle: statutes written as checked code"
   site-url: "https://tewf.github.io/law-oracle/"
-  repo-url: "https://github.com/Tewf/law-oracle"
+  repo-url: "https://github.com/demolombe/law-oracle"
   repo-branch: master
   repo-actions: [source, issue]
   page-navigation: true
