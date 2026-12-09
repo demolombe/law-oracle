@@ -9,7 +9,8 @@ A pin move is recorded here, not in decisions/.
 
 - The repository and its site moved with their organisation, now named Demolombe: `github.com/demolombe/law-oracle`
   and https://demolombe.github.io/law-oracle/. GitHub redirects the repository's old address, not the site's.
-- The licence of new code: AGPL-3.0-or-later from decision 0004; what is published stays Apache-2.0.
+- The licence of the code: AGPL-3.0-or-later for the whole repository from decision 0005, which replaces 0004.
+  Versions published before it stay available under Apache-2.0.
 - Pinned reader-ergonomics v1.24.3 (`722cfa4`), from v1.24.2 (`65e4247`): a server error is a warning in the online
   reference run, so a site that is down no longer fails the weekly job.
 
